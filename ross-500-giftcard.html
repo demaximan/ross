@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Claim Your $500 Ross Gift Card | DealSpotRewards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: #f0f4f0;
+    font-family: 'Lato', sans-serif;
+    color: #1a1a1a;
+    min-height: 100vh;
+  }
+
+  .lp {
+    max-width: 420px;
+    margin: 0 auto;
+    background: #fff;
+    min-height: 100vh;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(155deg, #1a5c2a 0%, #0e3d1a 100%);
+    padding: 24px 20px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-ring1 {
+    position: absolute; top: -50px; right: -50px;
+    width: 160px; height: 160px;
+    border: 30px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+  .hero-ring2 {
+    position: absolute; bottom: -40px; left: -40px;
+    width: 120px; height: 120px;
+    border: 20px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+  .brand-row {
+    display: flex; align-items: center; justify-content: center;
+    gap: 10px; margin-bottom: 14px;
+  }
+  .ross-badge {
+    background: #fff;
+    color: #1a5c2a;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 2px;
+    padding: 5px 14px;
+    border-radius: 6px;
+  }
+  .brand-label {
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .gift-card-visual {
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+    border: 2px solid rgba(255,255,255,0.25);
+    border-radius: 14px;
+    width: 220px;
+    margin: 0 auto 16px;
+    padding: 16px 18px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+    animation: cardFloat 3s ease-in-out infinite;
+  }
+  @keyframes cardFloat {
+    0%,100% { transform: translateY(0px) rotate(-1deg); }
+    50%      { transform: translateY(-6px) rotate(1deg); }
+  }
+  .gift-card-visual .gc-brand {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    color: #fff;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+  .gift-card-visual .gc-amount {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 34px;
+    color: #FFD700;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+  .gift-card-visual .gc-sub {
+    font-size: 11px;
+    color: rgba(255,255,255,0.65);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .gift-card-visual .gc-dots {
+    position: absolute; top: 14px; right: 14px;
+    display: flex; gap: 4px;
+  }
+  .gift-card-visual .gc-dots span {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+  }
+  .hero-headline {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 26px;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .hero-headline span { color: #FFD700; }
+  .hero-sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+  .hero-cta-mini {
+    display: inline-block;
+    background: #FFD700;
+    color: #1a1a1a;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 15px;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    animation: heroBtnPulse 2s ease-in-out infinite;
+    animation-delay: 1.5s;
+  }
+  @keyframes heroBtnPulse {
+    0%,100% { box-shadow: 0 0 0 0 rgba(255,215,0,0.5); }
+    50%      { box-shadow: 0 0 0 10px rgba(255,215,0,0); }
+  }
+
+  /* ── LIVE BAR ── */
+  .live-bar {
+    background: #fff8e1;
+    border-bottom: 2px solid #FFD700;
+    padding: 10px 16px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .live-dot {
+    width: 9px; height: 9px;
+    background: #e53935;
+    border-radius: 50%;
+    flex-shrink: 0;
+    position: relative;
+    animation: dotPulse 1.4s infinite;
+  }
+  .live-dot::after {
+    content: '';
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: #e53935;
+    animation: ring 1.8s ease-out infinite;
+  }
+  @keyframes dotPulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  @keyframes ring {
+    0%   { transform: translate(-50%,-50%) scale(1); opacity: 0.7; }
+    100% { transform: translate(-50%,-50%) scale(2.8); opacity: 0; }
+  }
+  .live-text { font-size: 12.5px; color: #5d4037; font-weight: 700; }
+  .live-text b { color: #e53935; }
+
+  /* ── ACTIVITY ── */
+  .activity-pill {
+    background: #e8f5e9;
+    border-left: 3px solid #2e7d32;
+    padding: 9px 14px;
+    margin: 12px 16px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .activity-pill p { font-size: 12.5px; color: #1b5e20; animation: tickerFade 5s ease infinite; }
+  .activity-pill b { font-weight: 700; }
+  @keyframes tickerFade {
+    0%   { opacity: 0; transform: translateY(6px); }
+    10%  { opacity: 1; transform: translateY(0); }
+    85%  { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-6px); }
+  }
+
+  /* ── STATS ── */
+  .stats-row {
+    display: flex; gap: 8px;
+    padding: 14px 16px 4px;
+  }
+  .stat-card {
+    flex: 1;
+    background: #f9fafb;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 12px 8px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 21px;
+    color: #1a5c2a;
+  }
+  .stat-label { font-size: 11px; color: #888; margin-top: 2px; }
+
+  /* ── PROGRESS ── */
+  .progress-wrap { padding: 12px 16px 4px; }
+  .progress-bar {
+    height: 7px;
+    background: #e8e8e8;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2e7d32, #66bb6a);
+    border-radius: 4px;
+    width: 0%;
+    animation: fillBar 1.5s cubic-bezier(0.25,1,0.5,1) forwards;
+    animation-delay: 1s;
+  }
+  @keyframes fillBar { from{width:0%} to{width:68%} }
+  .progress-label { font-size: 11.5px; color: #c62828; font-weight: 700; }
+
+  /* ── STEPS ── */
+  .section { padding: 20px 16px 6px; }
+  .section-title {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 17px;
+    color: #1a1a1a;
+    margin-bottom: 14px;
+  }
+  .steps { display: flex; flex-direction: column; gap: 10px; padding: 0 16px 6px; }
+  .step {
+    display: flex; align-items: flex-start; gap: 12px;
+    background: #f9fafb;
+    border: 1px solid #e8e8e8;
+    border-left: 3px solid #2e7d32;
+    border-radius: 0 10px 10px 0;
+    padding: 13px;
+  }
+  .step-num {
+    width: 30px; height: 30px;
+    background: #1a5c2a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900; font-size: 15px;
+    flex-shrink: 0;
+  }
+  .step-text { font-size: 14px; color: #333; line-height: 1.45; }
+  .step-text b { font-weight: 800; color: #1a1a1a; display: block; margin-bottom: 2px; }
+
+  /* ── TRUST ── */
+  .trust-row { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 16px 16px; }
+  .trust-chip {
+    display: flex; align-items: center; gap: 5px;
+    background: #e8f5e9;
+    border-radius: 20px;
+    padding: 6px 11px;
+    font-size: 12px; color: #1b5e20; font-weight: 700;
+    opacity: 0; transform: scale(0.85);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+  .trust-chip.visible { opacity: 1; transform: scale(1); }
+  .check {
+    width: 15px; height: 15px;
+    background: #2e7d32;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .check::after {
+    content: '';
+    display: block; width: 4px; height: 7px;
+    border-right: 1.5px solid #fff;
+    border-bottom: 1.5px solid #fff;
+    transform: rotate(45deg) translate(-1px,-1px);
+  }
+
+  /* ── TESTIMONIAL ── */
+  .testimonial {
+    background: #f9fafb;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 0 16px 14px;
+    position: relative;
+  }
+  .testimonial::before {
+    content: '\201C';
+    font-family: 'Nunito', sans-serif;
+    font-size: 56px;
+    color: #1a5c2a;
+    opacity: 0.15;
+    position: absolute;
+    top: -6px; left: 10px;
+    line-height: 1;
+  }
+  .testimonial p { font-size: 13.5px; color: #444; line-height: 1.55; padding-left: 8px; font-style: italic; }
+  .testimonial .author { font-size: 12px; color: #888; margin-top: 8px; font-style: normal; padding-left: 8px; }
+  .stars { color: #FFD700; font-size: 14px; }
+
+  /* ── URGENCY ── */
+  .urgency-box {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 12px;
+    margin: 0 16px 18px;
+    padding: 13px 14px;
+    display: flex; align-items: flex-start; gap: 10px;
+  }
+  .urgency-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+  .urgency-text { font-size: 13px; color: #5d4037; line-height: 1.5; }
+  .urgency-text b { font-weight: 800; color: #e65100; }
+
+  /* ── CTA ── */
+  .cta-section { padding: 4px 16px 22px; }
+  .cta-btn {
+    display: block; width: 100%;
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900; font-size: 19px;
+    padding: 18px 16px;
+    border-radius: 14px;
+    letter-spacing: 0.2px;
+    box-shadow: 0 4px 18px rgba(30,94,32,0.35);
+    transition: transform 0.1s, box-shadow 0.1s;
+    animation: ctaPulse 2.2s ease-in-out infinite;
+    animation-delay: 2s;
+  }
+  .cta-btn:active { transform: scale(0.97); }
+  @keyframes ctaPulse {
+    0%,100% { box-shadow: 0 4px 18px rgba(30,94,32,0.35); }
+    50%      { box-shadow: 0 4px 28px rgba(30,94,32,0.6); }
+  }
+  .cta-arrow { display: inline-block; animation: arrowBounce 1.2s ease-in-out infinite; margin-left: 6px; }
+  @keyframes arrowBounce {
+    0%,100% { transform: translateX(0); }
+    50%      { transform: translateX(5px); }
+  }
+  .cta-sub { text-align: center; font-size: 11.5px; color: #aaa; margin-top: 9px; }
+
+  /* ── DISCLAIMER ── */
+  .disclaimer { padding: 0 16px 16px; }
+  .disclaimer p { font-size: 11px; color: #ccc; line-height: 1.55; text-align: center; }
+
+  /* ── FAQ ── */
+  .faq-section { border-top: 1px solid #eee; padding: 20px 16px 36px; background: #fafafa; }
+  .faq-item { margin-bottom: 15px; }
+  .faq-q { font-weight: 800; font-size: 13.5px; color: #1a1a1a; margin-bottom: 4px; }
+  .faq-a { font-size: 13px; color: #666; line-height: 1.55; }
+
+  /* ── REVEAL ── */
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.08s; }
+  .reveal-delay-2 { transition-delay: 0.16s; }
+  .reveal-delay-3 { transition-delay: 0.24s; }
+  .reveal-delay-4 { transition-delay: 0.32s; }
+
+  /* Hero load stagger */
+  .ross-badge    { animation: fadeDown 0.5s ease both 0.05s; }
+  .gift-card-visual { animation: cardFloat 3s ease-in-out infinite, scaleIn 0.6s ease both 0.2s; }
+  .hero-headline { animation: fadeUp 0.55s ease both 0.35s; }
+  .hero-sub      { animation: fadeUp 0.5s ease both 0.48s; }
+  .hero-cta-mini { animation: scaleIn 0.45s ease both 0.6s, heroBtnPulse 2s ease-in-out infinite 2s; }
+  @keyframes fadeDown { from{opacity:0;transform:translateY(-18px)} to{opacity:1;transform:translateY(0)} }
+  @keyframes fadeUp   { from{opacity:0;transform:translateY(22px)}  to{opacity:1;transform:translateY(0)} }
+  @keyframes scaleIn  { from{opacity:0;transform:scale(0.88)}       to{opacity:1;transform:scale(1)} }
+
+  .live-bar      { animation: slideRight 0.5s ease both 0.7s; }
+  .activity-pill { animation: fadeUp 0.5s ease both 0.8s; }
+  @keyframes slideRight { from{opacity:0;transform:translateX(-20px)} to{opacity:1;transform:translateX(0)} }
+
+  .stat-card:nth-child(1) { animation: scaleIn 0.4s ease both 0.85s; }
+  .stat-card:nth-child(2) { animation: scaleIn 0.4s ease both 0.97s; }
+  .stat-card:nth-child(3) { animation: scaleIn 0.4s ease both 1.09s; }
+
+  .urgency-box { animation: fadeUp 0.5s ease both, shakeEl 0.5s ease 2.6s both; }
+  @keyframes shakeEl {
+    0%,100%{transform:translateX(0)} 20%{transform:translateX(-3px)}
+    40%{transform:translateX(3px)} 60%{transform:translateX(-2px)} 80%{transform:translateX(2px)}
+  }
+
+  @media (min-width: 520px) {
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  }
+</style>
+</head>
+<body>
+
+<div class="lp">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-ring1"></div>
+    <div class="hero-ring2"></div>
+    <div class="brand-row">
+      <div class="ross-badge">ROSS</div>
+      <div class="brand-label">Dress for Less</div>
+    </div>
+    <div class="gift-card-visual">
+      <div class="gc-dots"><span></span><span></span><span></span></div>
+      <div class="gc-brand">ROSS</div>
+      <div class="gc-amount">$500</div>
+      <div class="gc-sub">Gift Card</div>
+    </div>
+    <div class="hero-headline">You've Been Selected for a <span>$500 Ross Gift Card</span></div>
+    <div class="hero-sub">Complete your registration below — takes under 2 minutes. U.S. residents only.</div>
+    <a href="https://linkthem.net/aff_c?offer_id=2786&aff_id=1849" class="hero-cta-mini" target="_self">Claim My $500 Now &#8594;</a>
+  </div>
+
+  <!-- LIVE BAR -->
+  <div class="live-bar">
+    <div class="live-dot"></div>
+    <div class="live-text"><b>4,100 gift cards</b> claimed this week &middot; Offer ends <b>tonight</b></div>
+  </div>
+
+  <!-- ACTIVITY -->
+  <div class="activity-pill">
+    <p><b>Brittany from Georgia</b> just claimed her $500 Ross gift card!</p>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-num" id="s1">52K+</div>
+      <div class="stat-label">Winners So Far</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">2 Min</div>
+      <div class="stat-label">To Register</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">$0</div>
+      <div class="stat-label">Cost to Enter</div>
+    </div>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="progress-label">&#128308; 68% of gift cards claimed — limited spots remaining!</div>
+  </div>
+
+  <!-- STEPS -->
+  <div class="section reveal">
+    <div class="section-title">How to get your $500 Ross Gift Card</div>
+  </div>
+  <div class="steps">
+    <div class="step reveal reveal-delay-1">
+      <div class="step-num">1</div>
+      <div class="step-text"><b>Click Claim Now</b>Tap the button below to confirm your spot before it expires.</div>
+    </div>
+    <div class="step reveal reveal-delay-2">
+      <div class="step-num">2</div>
+      <div class="step-text"><b>Verify your eligibility</b>Enter your basic info — U.S. residents only.</div>
+    </div>
+    <div class="step reveal reveal-delay-3">
+      <div class="step-num">3</div>
+      <div class="step-text"><b>Complete 3–5 sponsored deals</b>Quick, free partner offers that unlock your reward.</div>
+    </div>
+    <div class="step reveal reveal-delay-4">
+      <div class="step-num">4</div>
+      <div class="step-text"><b>Receive your $500 Ross Gift Card</b>Delivered digitally or by mail — yours to spend in-store or online.</div>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="section reveal" style="padding-bottom: 10px;">
+    <div class="section-title">Why thousands choose this</div>
+  </div>
+  <div class="trust-row">
+    <div class="trust-chip"><div class="check"></div>100% free to enter</div>
+    <div class="trust-chip"><div class="check"></div>No credit card</div>
+    <div class="trust-chip"><div class="check"></div>Verified winners</div>
+    <div class="trust-chip"><div class="check"></div>U.S. only</div>
+    <div class="trust-chip"><div class="check"></div>Secure &amp; private</div>
+    <div class="trust-chip"><div class="check"></div>Under 2 minutes</div>
+  </div>
+
+  <!-- TESTIMONIAL -->
+  <div class="testimonial reveal">
+    <p>I saw this on TikTok and figured why not. Completed the steps and got my gift card within the week. Already used $200 of it at Ross!</p>
+    <div class="author"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> &mdash; Denise R., mom of 3, Atlanta</div>
+  </div>
+
+  <!-- URGENCY -->
+  <div class="urgency-box">
+    <div class="urgency-icon">&#9203;</div>
+    <div class="urgency-text"><b>Spots are filling fast.</b> Your $500 reward is only reserved once you complete eligibility verification. Don't let someone else claim your spot.</div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section reveal">
+    <a href="https://linkthem.net/aff_c?offer_id=2786&aff_id=1849" class="cta-btn" target="_self">Claim My $500 Ross Gift Card <span class="cta-arrow">&#8594;</span></a>
+    <div class="cta-sub">U.S. residents only &middot; Free to enter &middot; Takes under 2 minutes</div>
+  </div>
+
+  <!-- DISCLAIMER -->
+  <div class="disclaimer">
+    <p>By clicking above you confirm you are a U.S. resident and agree to the program terms. Reward delivery subject to eligibility verification. DealSpotRewards is an independent rewards platform not affiliated with Ross Stores, Inc.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="section-title" style="margin-bottom:16px;">Common questions</div>
+    <div class="faq-item">
+      <div class="faq-q">Is the $500 gift card really free?</div>
+      <div class="faq-a">Yes. There are no fees, no subscriptions, and no credit card required to participate.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Who is eligible?</div>
+      <div class="faq-a">U.S. residents only. Must be 18 or older to participate and claim the reward.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What are the "sponsored deals"?</div>
+      <div class="faq-a">Short, free partner offers that activate your gift card reward. Most take under a minute to complete.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Where can the gift card be used?</div>
+      <div class="faq-a">The $500 gift card can be used at any Ross Dress for Less location across the U.S.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How soon will I receive it?</div>
+      <div class="faq-a">Most verified participants receive their reward within 5–10 business days of completing all steps.</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  /* ── SCROLL REVEAL ── */
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  /* ── TRUST CHIPS STAGGER ── */
+  const chips = document.querySelectorAll('.trust-chip');
+  const chipObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        chips.forEach((c, i) => setTimeout(() => c.classList.add('visible'), i * 70));
+        chipObs.disconnect();
+      }
+    });
+  }, { threshold: 0.2 });
+  if (chips.length) chipObs.observe(chips[0].parentElement);
+
+  /* ── ACTIVITY TICKER ── */
+  const ticker = document.querySelector('.activity-pill p');
+  const messages = [
+    '<b>Brittany from Georgia</b> just claimed her $500 Ross gift card!',
+    '<b>Keisha from Texas</b> completed her registration 2 minutes ago.',
+    '<b>Ashley from Florida</b> is verifying her eligibility right now.',
+    '<b>Monique from California</b> just received her reward email!',
+    '<b>Tiffany from North Carolina</b> claimed her gift card today.',
+  ];
+  let idx = 0;
+  setInterval(() => {
+    idx = (idx + 1) % messages.length;
+    ticker.innerHTML = messages[idx];
+    ticker.style.animation = 'none';
+    ticker.offsetHeight;
+    ticker.style.animation = 'tickerFade 5s ease infinite';
+  }, 5000);
+</script>
+
+</body>
+</html>
